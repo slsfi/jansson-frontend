@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-dev.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([9e1bec9](https://github.com/slsfi/jansson-frontend/commit/9e1bec99b7953e73ff91254265f2371c263b5e6c))
+- Nginx: set real IP from trusted upstream proxy. ([7ada67a](https://github.com/slsfi/jansson-frontend/commit/7ada67a8fb001f59c303e003d8c34ea679f7b2f3))
 
 
 
@@ -2280,6 +2284,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-dev.1]: https://github.com/slsfi/jansson-frontend/compare/4.2.3-dev.1...4.3.1-dev.1
 [4.2.3-dev.1]: https://github.com/slsfi/jansson-frontend/compare/4.2.1-dev.1...4.2.3-dev.1
 [4.2.1-dev.1]: https://github.com/slsfi/jansson-frontend/compare/4.1.0-dev.1...4.2.1-dev.1
 [4.1.0-dev.1]: https://github.com/slsfi/jansson-frontend/compare/4.0.0-dev.1...4.1.0-dev.1
