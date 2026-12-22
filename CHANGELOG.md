@@ -8,11 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([3001e77](https://github.com/slsfi/jansson-frontend/commit/3001e7703f98b160ba9c03c2f57e423c57e53a1c))
+- Nginx: set real IP from trusted upstream proxy. ([500cc8f](https://github.com/slsfi/jansson-frontend/commit/500cc8f13a3b2c3f407e6dff94409cc90741fe14))
+- Lower SSR rate limit limit to 60 requests per minute. ([c2cc21f](https://github.com/slsfi/jansson-frontend/commit/c2cc21f8c21f9d2596da032a85c49c44d373974d))
 
 
 
@@ -2296,6 +2300,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/jansson-frontend/compare/4.2.3-production.1...4.3.1-production.1
 [4.2.3-production.1]: https://github.com/slsfi/jansson-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/jansson-frontend/compare/4.1.0-production.1...4.2.1-production.1
 [4.1.0-production.1]: https://github.com/slsfi/jansson-frontend/compare/4.0.0-production.1...4.1.0-production.1
